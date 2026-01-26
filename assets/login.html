@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeShield - Login</title>
+  <!-- Fonte e Ícones -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- CSS -->
+  <link rel="stylesheet" href="./css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <!-- Cabeçalho -->
+      <div class="login-header">
+        <i class="fa-solid fa-shield-halved logo-icon"></i>
+        <h1 class="logo-text">SafeShield</h1>
+        <p class="subtitle">Acesse sua conta para continuar.</p>
+      </div>
+
+      <form id="login-form">
+    <div class="input-container">
+        <label>E-mail Corporativo</label>
+        <div class="input-group">
+            <i class="fa-solid fa-envelope icon-prefix"></i>
+            <input type="email" id="email" placeholder="nome@empresa.com" required>
+        </div>
+    </div>
+
+    <div class="input-container">
+        <label>Senha</label>
+        <div class="input-group">
+            <i class="fa-solid fa-lock icon-prefix"></i>
+            <input type="password" id="password" placeholder="Digite sua senha" required>
+            <i class="fa-solid fa-eye" id="togglePassword"></i>
+        </div>
+    </div>
+
+    <div class="opcoes-login">
+  <label class="remember-me">
+    <input type="checkbox">
+    <span class="checkmark"></span>
+    <span>Lembrar de mim</span>
+  </label>
+
+  <a href="#" class="forgot-password">Esqueceu a senha?</a>
+</div>
+
+
+    <button type="submit" class="btn-entrar">
+        <span>Entrar</span>
+        <i class="fa-solid fa-arrow-right"></i>
+    </button>
+</form>
+
+      <!-- Rodapé -->
+      <div class="login-footer">
+        <p>Ainda não tem acesso? Contate o administrador.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="./js/login.js"></script>
+</body>
+</html>

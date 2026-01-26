@@ -1,0 +1,300 @@
+:root {
+  --azul-primario: #0d47a1;
+  --azul-hover: #e3f2fd;
+  --texto-escuro: #1f1f1f;
+  --texto-cinza: #5f6368;
+  --fundo-claro: #F8FAFC;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  background-color: var(--fundo-claro);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.login-card {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.12);
+  width: 100%;
+  max-width: 400px;
+}
+
+.login-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.logo-icon {
+  font-size: 2rem;
+  color: var(--azul-primario);
+}
+
+.logo-text {
+  margin: 0.5rem 0 0;
+  font-size: 1.8rem;
+  color: var(--texto-escuro);
+}
+
+.subtitle {
+  font-size: 0.9rem;
+  color: var(--texto-cinza);
+}
+
+.login-form .input-group {
+  position: relative;
+  margin-bottom: 1.2rem;
+}
+
+.input-icon {
+  position: absolute;
+  top: 50%;
+  left: 10px;
+  transform: translateY(-50%);
+  color: var(--texto-cinza);
+}
+
+.toggle-password {
+  position: absolute;
+  top: 50%;
+  right: 10px;
+  transform: translateY(-50%);
+  cursor: pointer;
+  color: var(--texto-cinza);
+}
+
+input {
+  width: 100%;
+  padding: 0.8rem 2.5rem 0.8rem 2.5rem;
+  border: 1px solid #dadce0;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+input:focus {
+  border-color: var(--azul-primario);
+}
+
+.error-message {
+  color: red;
+  font-size: 0.8rem;
+  margin-top: 0.3rem;
+  display: block;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: 0.85rem;
+}
+
+.forgot-link {
+  color: var(--azul-primario);
+  text-decoration: none;
+}
+
+.forgot-link:hover {
+  text-decoration: underline;
+}
+
+.btn-login {
+  width: 100%;
+  padding: 0.9rem;
+  background-color: var(--azul-primario);
+  color: #fff;
+  border: none;
+  border-radius: 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.btn-login:hover {
+  background-color: #08306b;
+}
+
+.btn-login:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.login-footer {
+  text-align: center;
+  margin-top: 1.5rem;
+  font-size: 0.85rem;
+  color: var(--texto-cinza);
+}
+/* Container que agrupa Label + Input */
+.input-container {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.input-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--texto-escuro);
+}
+
+/* O grupo que mantém ícone e input alinhados */
+.input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    background-color: #fff;
+    border: 1.5px solid #dadce0;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    padding: 0 15px; /* Espaçamento interno lateral */
+}
+
+/* Efeito ao clicar no campo */
+.input-group:focus-within {
+    border-color: var(--azul-primario);
+    box-shadow: 0 0 0 4px rgba(13, 71, 161, 0.1);
+}
+
+/* Ícones decorativos */
+.icon-prefix {
+    color: #9aa0a6;
+    font-size: 18px;
+    margin-right: 12px;
+}
+
+/* O Campo de texto real */
+.input-group input {
+    border: none;
+    outline: none;
+    padding: 14px 0;
+    width: 100%;
+    font-size: 16px;
+    color: var(--texto-escuro);
+    background: transparent;
+}
+
+/* Ícone de ver senha (olho) */
+#togglePassword {
+    color: #5f6368;
+    cursor: pointer;
+    padding: 10px;
+    margin-left: 5px;
+    transition: color 0.2s;
+}
+
+#togglePassword:hover {
+    color: var(--azul-primario);
+}
+
+/* Botão de Entrar Estilizado */
+.btn-entrar {
+    width: 100%;
+    padding: 14px;
+    background-color: var(--azul-primario);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    transition: background 0.3s, transform 0.1s;
+}
+
+.btn-entrar:hover {
+    background-color: #0b3a82;
+}
+
+.btn-entrar:active {
+    transform: scale(0.98);
+}
+/* ===== Opções de Login (Lembrar + Esqueceu) ===== */
+.opcoes-login {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 18px 0 24px;
+    font-size: 14px;
+}
+
+/* Checkbox customizado */
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    color: var(--texto-cinza);
+    user-select: none;
+    position: relative;
+}
+
+/* Esconde checkbox padrão */
+.remember-me input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+/* Caixa visual */
+.checkmark {
+    width: 18px;
+    height: 18px;
+    border: 2px solid #dadce0;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    background-color: #fff;
+}
+
+/* Check */
+.remember-me input:checked + .checkmark {
+    background-color: var(--azul-primario);
+    border-color: var(--azul-primario);
+}
+
+.remember-me input:checked + .checkmark::after {
+    content: "✓";
+    color: #fff;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+/* Hover */
+.remember-me:hover .checkmark {
+    border-color: var(--azul-primario);
+}
+
+/* Link Esqueceu senha */
+.forgot-password {
+    color: var(--azul-primario);
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s ease;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+    color: #08306b;
+}
